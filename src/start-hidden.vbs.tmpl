@@ -1,0 +1,7 @@
+Option Explicit
+Dim shell, fso, baseDir, cmd
+Set shell = CreateObject("WScript.Shell")
+Set fso = CreateObject("Scripting.FileSystemObject")
+baseDir = fso.GetParentFolderName(WScript.ScriptFullName)
+cmd = """__NODE_EXE__"" """ & baseDir & "\src\launcher.mjs"""
+shell.Run cmd, 0, False

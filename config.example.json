@@ -1,0 +1,8 @@
+{
+  "appPath": "",
+  "locale": "zh-TW",
+  "captureUntranslated": false,
+  "requireSignature": false,
+  "heartbeatMs": 2500,
+  "auditIntervalMs": 10000
+}
